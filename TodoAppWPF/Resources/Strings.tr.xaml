@@ -1,0 +1,72 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <system:String x:Key="Str_Categories">Kategoriler</system:String>
+    <system:String x:Key="Str_ShowAllTodos">Tümünü Göster</system:String>
+
+    <system:String x:Key="Str_NavTodos">Görevler</system:String>
+    <system:String x:Key="Str_NavCalendar">Takvim</system:String>
+    <system:String x:Key="Str_NavSupport">Destek</system:String>
+
+    <system:String x:Key="Str_NewTask">+ Yeni Görev</system:String>
+    <system:String x:Key="Str_SearchPlaceholder">Görev ara...</system:String>
+
+    <system:String x:Key="Str_FilterAll">TÜMÜ</system:String>
+    <system:String x:Key="Str_FilterActive">AKTİF</system:String>
+    <system:String x:Key="Str_FilterCompleted">TAMAMLANAN</system:String>
+    <system:String x:Key="Str_FilterPrimary">ÖNCELİKLİ</system:String>
+
+    <system:String x:Key="Str_Prev">Önceki</system:String>
+    <system:String x:Key="Str_Next">Sonraki</system:String>
+    <system:String x:Key="Str_Page">Sayfa</system:String>
+
+    <system:String x:Key="Str_NewTaskPopupTitle">Yeni Görev</system:String>
+    <system:String x:Key="Str_EnterTaskDetails">Görev bilgilerini girin</system:String>
+    <system:String x:Key="Str_TitleLabel">Başlık *</system:String>
+    <system:String x:Key="Str_NoteLabel">Not</system:String>
+    <system:String x:Key="Str_CategoryLabel">Kategori</system:String>
+    <system:String x:Key="Str_PrimaryTaskLabel">Öncelikli görev</system:String>
+    <system:String x:Key="Str_StartDateLabel">Başlangıç tarihi</system:String>
+    <system:String x:Key="Str_EndDateLabel">Bitiş tarihi</system:String>
+    <system:String x:Key="Str_TimeLabel">Saat (SS:DD)</system:String>
+    <system:String x:Key="Str_ReminderLabel">🔔  Son tarihten bir gün önce hatırlat</system:String>
+    <system:String x:Key="Str_Cancel">İptal</system:String>
+    <system:String x:Key="Str_Save">Kaydet</system:String>
+
+    <system:String x:Key="Str_ContactUs">Bize Ulaşın</system:String>
+    <system:String x:Key="Str_AddressLabel">ADRES</system:String>
+    <system:String x:Key="Str_PhoneLabel">TELEFON</system:String>
+    <system:String x:Key="Str_EmailLabel">E-POSTA</system:String>
+    <system:String x:Key="Str_OpenInMaps">📍 Google Haritalar'da Aç</system:String>
+
+    <system:String x:Key="Str_Mon">Pzt</system:String>
+    <system:String x:Key="Str_Tue">Sal</system:String>
+    <system:String x:Key="Str_Wed">Çar</system:String>
+    <system:String x:Key="Str_Thu">Per</system:String>
+    <system:String x:Key="Str_Fri">Cum</system:String>
+    <system:String x:Key="Str_Sat">Cmt</system:String>
+    <system:String x:Key="Str_Sun">Paz</system:String>
+
+    <system:String x:Key="Str_Logout">Çıkış Yap</system:String>
+    <system:String x:Key="Str_LogoutConfirmTitle">Çıkış Yap</system:String>
+    <system:String x:Key="Str_LogoutConfirmMessage">Çıkış yapmak istediğinize emin misiniz?</system:String>
+
+    <system:String x:Key="Str_Language">Dil</system:String>
+    <system:String x:Key="Str_English">English</system:String>
+    <system:String x:Key="Str_Turkish">Türkçe</system:String>
+
+    <system:String x:Key="Str_LoginTab">Giriş</system:String>
+    <system:String x:Key="Str_SignupTab">Kayıt Ol</system:String>
+    <system:String x:Key="Str_NameSurname">Ad Soyad</system:String>
+    <system:String x:Key="Str_Email">E-posta</system:String>
+    <system:String x:Key="Str_Password">Şifre</system:String>
+    <system:String x:Key="Str_PasswordAgain">Şifre (Tekrar)</system:String>
+    <system:String x:Key="Str_LoginButton">Giriş Yap</system:String>
+    <system:String x:Key="Str_CreateAccountButton">Hesap Oluştur</system:String>
+    <system:String x:Key="Str_Tagline">Görevlerini planla, takip et ve zamanında tamamla.</system:String>
+    <system:String x:Key="Str_PasswordsDontMatch">Şifreler eşleşmiyor.</system:String>
+    <system:String x:Key="Str_RegistrationFailed">Kayıt başarısız oldu.</system:String>
+    <system:String x:Key="Str_LoginFailed">Giriş başarısız oldu.</system:String>
+
+</ResourceDictionary>

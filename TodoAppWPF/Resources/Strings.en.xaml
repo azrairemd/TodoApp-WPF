@@ -1,0 +1,72 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <system:String x:Key="Str_Categories">Categories</system:String>
+    <system:String x:Key="Str_ShowAllTodos">Show All Todos</system:String>
+
+    <system:String x:Key="Str_NavTodos">Todos</system:String>
+    <system:String x:Key="Str_NavCalendar">Calendar</system:String>
+    <system:String x:Key="Str_NavSupport">Support</system:String>
+
+    <system:String x:Key="Str_NewTask">+ New Task</system:String>
+    <system:String x:Key="Str_SearchPlaceholder">Search tasks...</system:String>
+
+    <system:String x:Key="Str_FilterAll">ALL</system:String>
+    <system:String x:Key="Str_FilterActive">ACTIVE</system:String>
+    <system:String x:Key="Str_FilterCompleted">COMPLETED</system:String>
+    <system:String x:Key="Str_FilterPrimary">PRIMARY</system:String>
+
+    <system:String x:Key="Str_Prev">Prev</system:String>
+    <system:String x:Key="Str_Next">Next</system:String>
+    <system:String x:Key="Str_Page">Page</system:String>
+
+    <system:String x:Key="Str_NewTaskPopupTitle">New Task</system:String>
+    <system:String x:Key="Str_EnterTaskDetails">Enter task details</system:String>
+    <system:String x:Key="Str_TitleLabel">Title *</system:String>
+    <system:String x:Key="Str_NoteLabel">Note</system:String>
+    <system:String x:Key="Str_CategoryLabel">Category</system:String>
+    <system:String x:Key="Str_PrimaryTaskLabel">Primary task</system:String>
+    <system:String x:Key="Str_StartDateLabel">Start date</system:String>
+    <system:String x:Key="Str_EndDateLabel">End date</system:String>
+    <system:String x:Key="Str_TimeLabel">Time (HH:MM)</system:String>
+    <system:String x:Key="Str_ReminderLabel">🔔  Reminder one day before the deadline</system:String>
+    <system:String x:Key="Str_Cancel">Cancel</system:String>
+    <system:String x:Key="Str_Save">Save</system:String>
+
+    <system:String x:Key="Str_ContactUs">Contact Us</system:String>
+    <system:String x:Key="Str_AddressLabel">ADDRESS</system:String>
+    <system:String x:Key="Str_PhoneLabel">PHONE</system:String>
+    <system:String x:Key="Str_EmailLabel">EMAIL</system:String>
+    <system:String x:Key="Str_OpenInMaps">📍 Open in Google Maps</system:String>
+
+    <system:String x:Key="Str_Mon">Mon</system:String>
+    <system:String x:Key="Str_Tue">Tue</system:String>
+    <system:String x:Key="Str_Wed">Wed</system:String>
+    <system:String x:Key="Str_Thu">Thu</system:String>
+    <system:String x:Key="Str_Fri">Fri</system:String>
+    <system:String x:Key="Str_Sat">Sat</system:String>
+    <system:String x:Key="Str_Sun">Sun</system:String>
+
+    <system:String x:Key="Str_Logout">Logout</system:String>
+    <system:String x:Key="Str_LogoutConfirmTitle">Logout</system:String>
+    <system:String x:Key="Str_LogoutConfirmMessage">Are you sure you want to log out?</system:String>
+
+    <system:String x:Key="Str_Language">Language</system:String>
+    <system:String x:Key="Str_English">English</system:String>
+    <system:String x:Key="Str_Turkish">Türkçe</system:String>
+
+    <system:String x:Key="Str_LoginTab">Login</system:String>
+    <system:String x:Key="Str_SignupTab">Sign up</system:String>
+    <system:String x:Key="Str_NameSurname">Name Surname</system:String>
+    <system:String x:Key="Str_Email">E-mail</system:String>
+    <system:String x:Key="Str_Password">Password</system:String>
+    <system:String x:Key="Str_PasswordAgain">Password (Again)</system:String>
+    <system:String x:Key="Str_LoginButton">Login</system:String>
+    <system:String x:Key="Str_CreateAccountButton">Create an Account</system:String>
+    <system:String x:Key="Str_Tagline">Plan your tasks, track them, and complete them on time.</system:String>
+    <system:String x:Key="Str_PasswordsDontMatch">The passwords don't match.</system:String>
+    <system:String x:Key="Str_RegistrationFailed">Registration failed.</system:String>
+    <system:String x:Key="Str_LoginFailed">Login failed.</system:String>
+
+</ResourceDictionary>
